@@ -1,0 +1,51 @@
+/* The glass itself comes from the desktop (the liquid-glass extension). These are only the shapes on top of it, the same as in Lunoriyfin and Lunoriy Chat. */
+:root { --accent-bg-color: #99cbff; --accent-fg-color: #0e1c2a; }
+window.ssd { background-color: rgba(14,18,28,.20); color: #fff; font-size: 15px; border-radius: 15px; }
+window.ssd.solid { background-color: #1b2130; }
+window.ssd.maximized, window.ssd.fullscreen { border-radius: 0; }
+.ssd scrolledwindow, .ssd viewport { background: none; box-shadow: none; }
+.ssd undershoot, .ssd overshoot { background: none; box-shadow: none; }
+.ssd *:focus-visible { outline: 2px solid rgba(255,255,255,.75); outline-offset: 2px; }
+.ssd selection { background: rgba(153,203,255,.38); color: #fff; }
+.dim { color: rgba(255,255,255,.68); }
+.small { font-size: 13px; }
+.num { font-feature-settings: "tnum"; }
+.name { font-weight: 600; }
+.big { font-size: 34px; font-weight: 700; letter-spacing: -.8px; }
+.section { font-size: 20px; font-weight: 700; letter-spacing: -.3px; margin-top: 12px; }
+.title { font-size: 24px; font-weight: 700; letter-spacing: -.5px; }
+.figure { font-size: 22px; font-weight: 700; letter-spacing: -.4px; }
+.meter { font-size: 34px; font-weight: 700; letter-spacing: -.8px; }
+.state { font-size: 20px; font-weight: 700; letter-spacing: -.3px; }
+.good { color: #8fe6ad; } .warn { color: #ffd48a; } .bad { color: #ffa298; }
+.page { padding: 10px 30px 30px 30px; }
+
+.headbar { padding: 11px 14px 11px 16px; }
+.pill > button { border-radius: 99px; padding: 4px 16px; min-height: 28px; background: none; border: none; box-shadow: none; color: rgba(255,255,255,.82); font-weight: 600; transition: color 220ms, transform 320ms cubic-bezier(.3,1.5,.5,1); }
+.pill > button:hover { color: #fff; }
+.pill > button:active { transform: scale(.94); }
+
+.glass, button.drive { background: rgba(255,255,255,.08); border-radius: 22px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.10), inset 0 1px 0 rgba(255,255,255,.12); }
+button.drive { border: none; padding: 20px 22px; color: #fff; font-weight: 400; transition: background 220ms, transform 420ms cubic-bezier(.3,1.45,.45,1); }
+button.drive:hover { background: rgba(255,255,255,.12); }
+button.drive:active { transform: scale(.985); }
+.panel { padding: 18px 20px; }
+.rows { padding: 5px; }
+.fact { padding: 11px 16px; }
+.spot { min-width: 9px; min-height: 9px; border-radius: 99px; background: #fff; margin-top: 6px; }
+.spot.warn { background: #ffd48a; } .spot.bad { background: #ffa298; }
+
+button.chip { border-radius: 99px; padding: 5px 16px; min-height: 24px; font-weight: 600; color: #fff; background: rgba(255,255,255,.12); border: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.22); text-decoration: none; transition: background 220ms, transform 380ms cubic-bezier(.3,1.6,.5,1); }
+button.chip:hover { background: rgba(255,255,255,.22); }
+button.chip label { color: #fff; text-decoration: none; }
+button.go { border-radius: 99px; padding: 9px 24px; min-height: 28px; font-size: 16px; font-weight: 700; background: rgba(255,255,255,.90); color: #12161f; border: none; box-shadow: 0 6px 22px rgba(0,8,30,.35); transition: background 220ms, transform 380ms cubic-bezier(.3,1.6,.5,1); }
+button.go:hover { background: #fff; }
+button.chip:active, button.go:active { transform: scale(.94); }
+button.chip:disabled, button.go:disabled { opacity: .5; }
+
+.ssd scrollbar, .ssd scrollbar > range, .ssd scrollbar > range > trough { background: none; border: none; box-shadow: none; outline: none; min-width: 0; padding: 0; margin: 0; }
+.ssd scrollbar.vertical { padding: 6px 4px 12px 4px; }
+.ssd scrollbar.vertical > range > trough > slider, .ssd scrollbar.vertical.overlay-indicator:not(.dragging):not(.hovering) > range > trough > slider { min-width: 5px; min-height: 48px; margin: 0; border: none; outline: none; border-radius: 99px;
+  background: rgba(255,255,255,.42); box-shadow: 0 0 5px rgba(0,8,30,.28); transition: min-width 240ms cubic-bezier(.3,1.4,.5,1), background 200ms; }
+.ssd scrollbar.vertical.hovering > range > trough > slider, .ssd scrollbar.vertical.dragging > range > trough > slider { min-width: 9px; background: rgba(255,255,255,.70); }
+.ssd toast { background: rgba(24,29,43,.94); color: #fff; border-radius: 99px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14), 0 8px 26px rgba(0,8,30,.32); }
