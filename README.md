@@ -1,6 +1,6 @@
 # Lunoriy SSD
 
-Health, speed and care for Samsung NVMe drives on Linux, in the look of Lunoriyfin and Lunoriy Chat. GTK 4 and Python, with a small measuring program in C.
+Health, speed and care for Samsung NVMe drives on Linux. GTK 4 and Python, with a small measuring program in C.
 
 ![Overview](images/overview.jpg)
 
