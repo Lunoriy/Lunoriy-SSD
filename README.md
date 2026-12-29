@@ -26,7 +26,6 @@ git clone https://github.com/Lunoriy/lunoriy-ssd.git && cd lunoriy-ssd
 
 ## For developers
 - `drives.py` data and hints (rated values in `RATED`), `bench.c` + `speed.py` measuring, `app.py` window and pages, `parts.py` building blocks, `motion.py` animations (from Lunoriyfin).
-- Tests: `python3 tests/test_drives.py` and `tests/headless.sh 1400x1000 python3 tests/shots.py <folder>`
 
 The blur behind the window comes from a desktop that provides it, such as [liquid-glass](https://github.com/Lunoriy/liquid-glass).
 
